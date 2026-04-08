@@ -1,0 +1,9 @@
+<!-- Talent Development Icon -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="40" fill="none" stroke="#0047AB" stroke-width="2"/>
+  <path d="M30,55 C30,45 40,35 50,35 C60,35 70,45 70,55" 
+        fill="none" 
+        stroke="#0047AB" 
+        stroke-width="2"
+        stroke-linecap="round"/>
+</svg>
